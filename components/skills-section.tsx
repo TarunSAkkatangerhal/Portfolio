@@ -66,7 +66,7 @@ export function SkillsSection({
               ))}
             </div>
 
-            <div className="relative z-[1] grid gap-3">
+            <div className="relative z-[1] grid gap-3 max-h-[480px] overflow-y-auto pr-1 custom-scroll">
               {filteredSkills.map((node, index) => (
                 <motion.button
                   animate={{ opacity: 1, y: 0 }}

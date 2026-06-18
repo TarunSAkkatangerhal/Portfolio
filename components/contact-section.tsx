@@ -173,7 +173,7 @@ export function ContactSection({
 
                     <div className="flex flex-wrap items-center justify-between gap-4 border-t pt-5" style={{ borderColor: "var(--card-border)" }}>
                       <p className="max-w-md text-sm leading-6 text-dim">
-                        The local form works now. Add Resend credentials later to deliver real email.
+                        Your message will be delivered directly to my inbox. I typically respond within 24 hours.
                       </p>
                       <button
                         className="focus-ring inline-flex items-center gap-3 rounded-md border border-accent/40 bg-accent/12 px-6 py-3 text-sm font-medium text-accent shadow-orb transition hover:-translate-y-0.5"

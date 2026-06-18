@@ -203,6 +203,8 @@ export function PortalShell() {
     const pressed: string[] = [];
 
     const onKeyDown = (event: KeyboardEvent) => {
+      if (!event.key) return;
+
       if (event.ctrlKey && event.shiftKey && event.key.toLowerCase() === "t") {
         event.preventDefault();
         setTerminalOpen((current) => !current);
